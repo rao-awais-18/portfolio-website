@@ -21,8 +21,7 @@ let isDeleting = false;
 const typingText = document.getElementById("typing-text");
 
 function typeEffect() {
-
-if (!typingText) return;
+  if (!typingText) return;
 
   currentWord = words[wordIndex];
 
@@ -69,8 +68,7 @@ dynamic skill cards logic
 
 // helper function to make a card
 function createSkillCard(skill) {
-
-    return `
+  return `
 
         <div class="skill-card">
 
@@ -99,29 +97,21 @@ function createSkillCard(skill) {
 
 // render skill cards
 function renderSkills(skillList, container) {
+  let cards = "";
 
-    let cards = "";
+  skillList.forEach(function (skill) {
+    cards += createSkillCard(skill);
+  });
 
-    skillList.forEach(function(skill){
-
-        cards += createSkillCard(skill);
-
-    });
-
-    container.innerHTML = cards;
-
+  container.innerHTML = cards;
 }
 
 if (skillsGrid && typeof skills !== "undefined") {
+  renderSkills(
+    skills.filter((skill) => skill.showOnHome),
 
-    renderSkills(
-
-        skills.filter(skill => skill.showOnHome),
-
-        skillsGrid
-
-    );
-
+    skillsGrid,
+  );
 }
 
 /* ----------------------------------------------
@@ -180,7 +170,9 @@ function createProjectCard(project) {
 
                 <img
                     src="${project.thumbnail}"
-                    alt="${project.title}"
+                    alt="${project.title} project screenshot"
+                    loading="lazy"
+                    decoding="async"
                 />
 
                 <a href="project-details.html?id=${project.id}" class="project-overlay">
@@ -250,19 +242,15 @@ function createProjectCard(project) {
 
 // render projects
 function renderProjects(projectList, container) {
-
   if (!container) return;
 
   let cards = "";
 
-  projectList.forEach(function(project){
-
+  projectList.forEach(function (project) {
     cards += createProjectCard(project);
-
   });
 
   container.innerHTML = cards;
-
 }
 
 // fuction to make whole project card clickable, click event
@@ -286,16 +274,11 @@ function enableProjectCardClick() {
 const homeProjectsGrid = document.getElementById("projects-grid");
 
 if (homeProjectsGrid) {
+  renderProjects(
+    projects.filter((project) => project.showOnHome),
 
-    renderProjects(
+    homeProjectsGrid,
+  );
 
-        projects.filter(project => project.showOnHome),
-
-        homeProjectsGrid
-
-    );
-
-    enableProjectCardClick();
-
+  enableProjectCardClick();
 }
-

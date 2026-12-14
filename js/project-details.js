@@ -110,7 +110,11 @@ function renderProjectHero() {
 
 <div class="project-hero-image">
 
-            <img src="${thumbnail}" alt="${title}">
+            <img src="${thumbnail}" 
+            alt="${title} project screenshot"
+            loading="lazy"
+            decoding="async"
+            >
 
             <div class="project-badges">
 
@@ -189,7 +193,7 @@ function renderGallery() {
 
             <div class="gallery-item" data-index="${index}">
 
-                <img src="${image}" alt="${title} Screenshot" data-index="${index}">
+                <img src="${image}" alt="${title} project Screenshot" loading="lazy" data-index="${index}">
 
 <div class="gallery-overlay" aria-label="view image">
 
