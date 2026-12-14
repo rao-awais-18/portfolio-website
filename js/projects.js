@@ -1099,11 +1099,14 @@ const projects = [
     overviewHeading: "Designing My Digital Identity",
     detailedDescription:
       "A high-performance personal portfolio built with vanilla HTML5, CSS3, and modular JavaScript. Instead of static hardcoded pages, projects, skills, and case studies render dynamically from structured data objects with responsive layouts tailored from 385px mobile screens to wide desktops.",
-    thumbnail: "images/projects/project1/placeholder.avif",
+    thumbnail: "images/projects/portfolio-website/portfolio-website-thumbnail.webp",
     screenshots: [
-      "images/projects/project1/p1-img1.jpg",
-      "images/projects/project1/p1-img2.jpg",
-      "images/projects/project1/p1-img3.jpg",
+      "images/projects/portfolio-website/portfolio-img1.webp",
+      "images/projects/portfolio-website/portfolio-img2.webp",
+      "images/projects/portfolio-website/portfolio-img3.webp",
+      "images/projects/portfolio-website/portfolio-img4.webp",
+      "images/projects/portfolio-website/portfolio-img5.webp",
+      "images/projects/portfolio-website/portfolio-img6.webp"
     ],
     technologies: [
       {
