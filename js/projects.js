@@ -1172,8 +1172,8 @@ const projects = [
         icon: "fa-solid fa-mobile-screen-button",
       },
     ],
-    github: "https://github.com/rao-awais-18/personal-portfolio",
-    liveDemo: "https://rao-awais-18.github.io/personal-portfolio/",
+    github: "https://github.com/rao-awais-18/portfolio-website",
+    liveDemo: "https://rao-awais-18.github.io/portfolio-website/",
     resources: [
       {
         title: "Case Study",
