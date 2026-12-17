@@ -20,666 +20,6 @@
 //
 // ======================================================
 
-// const projects = [
-//   {
-//     id: 4,
-
-//     slug: "smart-study-companion", // Future SEO URL
-
-//     title: "Smart Study Companion",
-
-//     category: "Flutter Application",
-
-//     shortDescription:
-//       "Modern and cross plateform educational app, which can manage all your study tasks and assist you with its unique AI feature.",
-
-//     overviewHeading: "Your Online Study Manager",
-
-//     detailedDescription:
-//       "A professional portfolio website built with HTML, CSS and JavaScript. The project follows reusable components, dynamic rendering, responsive layouts and clean architecture.",
-
-//     thumbnail: "images/projects/project1/thumbnail.jpeg",
-
-//     screenshots: [
-//       "images/projects/project1/p1-img1.jpg",
-//       "images/projects/project1/p1-img1.jpg",
-//       "images/projects/project1/p1-img2.jpg",
-//     ],
-
-//     technologies: [
-//       {
-//         name: "HTML5",
-//         role: "Structure",
-//         icon: "fa-brands fa-html5",
-//         className: "html5-tech",
-//       },
-//       {
-//         name: "CSS3",
-//         role: "Styling",
-//         icon: "fa-brands fa-css3-alt",
-//         className: "css3-tech",
-//       },
-//       {
-//         name: "JavaScript",
-//         role: "Logic",
-//         icon: "fa-brands fa-js",
-//         className: "javascript-tech",
-//       },
-//       {
-//         name: "Local Storage",
-//         role: "Browser API",
-//         icon: "fa-solid fa-database",
-//         className: "localstorage-tech",
-//       },
-//     ],
-
-//     features: [
-//       {
-//         title: "CRUD Operations",
-//         description:
-//           "Create, edit, update and delete tasks with a smooth workflow.",
-//         icon: "fa-solid fa-pen-to-square",
-//       },
-
-//       {
-//         title: "Task Categories",
-//         description:
-//           "Organize tasks into different categories for better management.",
-//         icon: "fa-solid fa-folder-tree",
-//       },
-
-//       {
-//         title: "Priority Levels",
-//         description:
-//           "Assign priorities to focus on the most important tasks first.",
-//         icon: "fa-solid fa-flag",
-//       },
-
-//       {
-//         title: "Local Storage",
-//         description:
-//           "Automatically saves tasks in the browser without a database.",
-//         icon: "fa-solid fa-database",
-//       },
-
-//       {
-//         title: "Search Tasks",
-//         description: "Quickly find tasks using instant search functionality.",
-//         icon: "fa-solid fa-magnifying-glass",
-//       },
-
-//       {
-//         title: "Responsive UI",
-//         description:
-//           "Works smoothly across desktop, tablet and mobile devices.",
-//         icon: "fa-solid fa-mobile-screen-button",
-//       },
-//     ],
-
-//     github: "https://github.com/rao-awais-18/personal-portfolio", // temporary placeholder, replace with your own repo link
-
-//     liveDemo: "https://rao-awais-18.github.io/personal-portfolio/", // temporary placeholder, replace with your own live demo link
-
-//     // resources can be used to add additional links like case studies, Figma designs, etc. You can add as many resources as you want. Each resource should have a title, url and icon (Font Awesome icon class)
-//     resources: [
-//       {
-//         title: "Case Study",
-
-//         url: "#",
-
-//         icon: "fa-solid fa-file-lines",
-//       },
-
-//       {
-//         title: "Figma Design",
-
-//         url: "#",
-
-//         icon: "fa-brands fa-figma",
-//       },
-//     ],
-
-//     badges: ["Featured", "In Progress"],
-
-//     showOnHome: true,
-
-//     // PROJECT INFORMATION ARRAY(OBJECT BASED)
-//     projectInformation: [
-//       {
-//         label: "Year",
-//         value: "2025",
-//         icon: "fa-regular fa-calendar",
-//       },
-
-//       {
-//         label: "Duration",
-//         value: "3 Weeks",
-//         icon: "fa-regular fa-clock",
-//       },
-
-//       {
-//         label: "Status",
-//         value: "In Progress",
-//         icon: "fa-solid fa-circle-check",
-//       },
-
-//       {
-//         label: "Role",
-//         value: "Frontend Developer",
-//         icon: "fa-solid fa-user",
-//       },
-
-//       {
-//         label: "Client",
-//         value: "Personal Project",
-//         icon: "fa-solid fa-building",
-//       },
-
-//       {
-//         label: "Platform",
-//         value: "Web",
-//         icon: "fa-solid fa-desktop",
-//       },
-
-//       {
-//         label: "Version",
-//         value: "1.0",
-//         icon: "fa-solid fa-code-branch",
-//       },
-
-//       {
-//         label: "Last Updated",
-//         value: "July 2026",
-//         icon: "fa-solid fa-rotate",
-//       },
-//     ],
-//   },
-
-//   {
-//     id: 1,
-
-//     slug: "personal-portfolio", // Future SEO URL
-
-//     title: "Personal Portfolio",
-
-//     category: "Frontend Development",
-
-//     shortDescription:
-//       "Modern responsive portfolio website with dynamic project and skill management.",
-
-//     overviewHeading: "Designing My Digital Identity",
-
-//     detailedDescription:
-//       "A professional portfolio website built with HTML, CSS and JavaScript. The project follows reusable components, dynamic rendering, responsive layouts and clean architecture.",
-
-//     thumbnail: "images/projects/project1/placeholder.avif",
-
-//     screenshots: [
-//       "images/projects/project1/p1-img1.jpg",
-//       "images/projects/project1/p1-img1.jpg",
-//       "images/projects/project1/p1-img2.jpg",
-//     ],
-
-//     technologies: [
-//       {
-//         name: "HTML5",
-//         role: "Structure",
-//         icon: "fa-brands fa-html5",
-//         className: "html5-tech",
-//       },
-//       {
-//         name: "CSS3",
-//         role: "Styling",
-//         icon: "fa-brands fa-css3-alt",
-//         className: "css3-tech",
-//       },
-//       {
-//         name: "JavaScript",
-//         role: "Logic",
-//         icon: "fa-brands fa-js",
-//         className: "javascript-tech",
-//       },
-//       {
-//         name: "Local Storage",
-//         role: "Browser API",
-//         icon: "fa-solid fa-database",
-//         className: "localstorage-tech",
-//       },
-//     ],
-
-//     features: [
-//       {
-//         title: "CRUD Operations",
-//         description:
-//           "Create, edit, update and delete tasks with a smooth workflow.",
-//         icon: "fa-solid fa-pen-to-square",
-//       },
-
-//       {
-//         title: "Task Categories",
-//         description:
-//           "Organize tasks into different categories for better management.",
-//         icon: "fa-solid fa-folder-tree",
-//       },
-
-//       {
-//         title: "Priority Levels",
-//         description:
-//           "Assign priorities to focus on the most important tasks first.",
-//         icon: "fa-solid fa-flag",
-//       },
-
-//       {
-//         title: "Local Storage",
-//         description:
-//           "Automatically saves tasks in the browser without a database.",
-//         icon: "fa-solid fa-database",
-//       },
-
-//       {
-//         title: "Search Tasks",
-//         description: "Quickly find tasks using instant search functionality.",
-//         icon: "fa-solid fa-magnifying-glass",
-//       },
-
-//       {
-//         title: "Responsive UI",
-//         description:
-//           "Works smoothly across desktop, tablet and mobile devices.",
-//         icon: "fa-solid fa-mobile-screen-button",
-//       },
-//     ],
-
-//     github: "https://github.com/rao-awais-18/personal-portfolio", // temporary placeholder, replace with your own repo link
-
-//     liveDemo: "https://rao-awais-18.github.io/personal-portfolio/", // temporary placeholder, replace with your own live demo link
-
-//     // resources can be used to add additional links like case studies, Figma designs, etc. You can add as many resources as you want. Each resource should have a title, url and icon (Font Awesome icon class)
-//     resources: [
-//       {
-//         title: "Case Study",
-
-//         url: "#",
-
-//         icon: "fa-solid fa-file-lines",
-//       },
-
-//       {
-//         title: "Figma Design",
-
-//         url: "#",
-
-//         icon: "fa-brands fa-figma",
-//       },
-//     ],
-
-//     badges: ["Featured", "In Progress"],
-
-//     showOnHome: true,
-
-//     // PROJECT INFORMATION ARRAY(OBJECT BASED)
-//     projectInformation: [
-//       {
-//         label: "Year",
-//         value: "2025",
-//         icon: "fa-regular fa-calendar",
-//       },
-
-//       {
-//         label: "Duration",
-//         value: "3 Weeks",
-//         icon: "fa-regular fa-clock",
-//       },
-
-//       {
-//         label: "Status",
-//         value: "In Progress",
-//         icon: "fa-solid fa-circle-check",
-//       },
-
-//       {
-//         label: "Role",
-//         value: "Frontend Developer",
-//         icon: "fa-solid fa-user",
-//       },
-
-//       {
-//         label: "Client",
-//         value: "Personal Project",
-//         icon: "fa-solid fa-building",
-//       },
-
-//       {
-//         label: "Platform",
-//         value: "Web",
-//         icon: "fa-solid fa-desktop",
-//       },
-
-//       {
-//         label: "Version",
-//         value: "1.0",
-//         icon: "fa-solid fa-code-branch",
-//       },
-
-//       {
-//         label: "Last Updated",
-//         value: "July 2026",
-//         icon: "fa-solid fa-rotate",
-//       },
-//     ],
-//   },
-
-//   {
-//     id: 2,
-
-//     slug: "ngo-management-system",
-
-//     title: "NGO Management System",
-
-//     category: "Full Stack Development",
-
-//     shortDescription:
-//       "Complete NGO management system with member registration and donation tracking.",
-
-//     overviewHeading: "Digitalizing NGOs Management",
-
-//     detailedDescription:
-//       "A complete management system for NGOs including member management, donations, reports, authentication and dashboard.",
-
-//     thumbnail: "images/projects/project1/placeholder.avif",
-
-//     screenshots: [
-//       "images/projects/project2/p2i-img1.png",
-//       "images/projects/project2/p2i-img2.png",
-//       "images/projects/project2/p2i-img3.png",
-//     ],
-
-//     technologies: [
-//       {
-//         name: "HTML5",
-//         role: "Structure",
-//         icon: "fa-brands fa-html5",
-//         className: "html5-tech",
-//       },
-//       {
-//         name: "CSS3",
-//         role: "Styling",
-//         icon: "fa-brands fa-css3-alt",
-//         className: "css3-tech",
-//       },
-//       {
-//         name: "JavaScript",
-//         role: "Logic",
-//         icon: "fa-brands fa-js",
-//         className: "javascript-tech",
-//       },
-//       {
-//         name: "Local Storage",
-//         role: "Browser API",
-//         icon: "fa-solid fa-database",
-//         className: "localstorage-tech",
-//       },
-//     ],
-
-//     features: [
-//       {
-//         title: "CRUD Operations",
-//         description:
-//           "Create, edit, update and delete tasks with a smooth workflow.",
-//         icon: "fa-solid fa-pen-to-square",
-//       },
-
-//       {
-//         title: "Task Categories",
-//         description:
-//           "Organize tasks into different categories for better management.",
-//         icon: "fa-solid fa-folder-tree",
-//       },
-
-//       {
-//         title: "Priority Levels",
-//         description:
-//           "Assign priorities to focus on the most important tasks first.",
-//         icon: "fa-solid fa-flag",
-//       },
-
-//       {
-//         title: "Local Storage",
-//         description:
-//           "Automatically saves tasks in the browser without a database.",
-//         icon: "fa-solid fa-database",
-//       },
-
-//       {
-//         title: "Search Tasks",
-//         description: "Quickly find tasks using instant search functionality.",
-//         icon: "fa-solid fa-magnifying-glass",
-//       },
-
-//       {
-//         title: "Responsive UI",
-//         description:
-//           "Works smoothly across desktop, tablet and mobile devices.",
-//         icon: "fa-solid fa-mobile-screen-button",
-//       },
-//     ],
-
-//     github: "#",
-
-//     liveDemo: "#",
-
-//     badges: ["Featured"],
-
-//     showOnHome: true,
-
-//     projectInformation: [
-//       {
-//         label: "Year",
-//         value: "2025",
-//         icon: "fa-regular fa-calendar",
-//       },
-
-//       {
-//         label: "Duration",
-//         value: "3 Weeks",
-//         icon: "fa-regular fa-clock",
-//       },
-
-//       {
-//         label: "Status",
-//         value: "In Progress",
-//         icon: "fa-solid fa-circle-check",
-//       },
-
-//       {
-//         label: "Role",
-//         value: "Frontend Developer",
-//         icon: "fa-solid fa-user",
-//       },
-
-//       {
-//         label: "Client",
-//         value: "Personal Project",
-//         icon: "fa-solid fa-building",
-//       },
-
-//       {
-//         label: "Platform",
-//         value: "Web",
-//         icon: "fa-solid fa-desktop",
-//       },
-
-//       {
-//         label: "Version",
-//         value: "1.0",
-//         icon: "fa-solid fa-code-branch",
-//       },
-
-//       {
-//         label: "Last Updated",
-//         value: "July 2026",
-//         icon: "fa-solid fa-rotate",
-//       },
-//     ],
-//   },
-
-//   {
-//     id: 3,
-
-//     slug: "task-manager-app",
-
-//     title: "Task Manager App",
-
-//     category: "JavaScript Application",
-
-//     shortDescription:
-//       "Task management application with local storage and productivity features.",
-
-//     overviewHeading: "Designing Your Online Task Management",
-
-//     detailedDescription:
-//       "A JavaScript-based task manager allowing users to organize daily work using categories, priorities, deadlines and local storage.",
-
-//     thumbnail: "images/projects/project1/placeholder.avif",
-
-//     screenshots: [
-//       "images/projects/project3/p3-img1.png",
-//       "images/projects/project3/p3-img1.png",
-//       "images/projects/project3/p3-img1.png",
-//     ],
-
-//     technologies: [
-//       {
-//         name: "HTML5",
-//         role: "Structure",
-//         icon: "fa-brands fa-html5",
-//         className: "html5-tech",
-//       },
-//       {
-//         name: "CSS3",
-//         role: "Styling",
-//         icon: "fa-brands fa-css3-alt",
-//         className: "css3-tech",
-//       },
-//       {
-//         name: "JavaScript",
-//         role: "Logic",
-//         icon: "fa-brands fa-js",
-//         className: "javascript-tech",
-//       },
-//       {
-//         name: "Local Storage",
-//         role: "Browser API",
-//         icon: "fa-solid fa-database",
-//         className: "localstorage-tech",
-//       },
-//     ],
-
-//     features: [
-//       {
-//         title: "CRUD Operations",
-//         description:
-//           "Create, edit, update and delete tasks with a smooth workflow.",
-//         icon: "fa-solid fa-pen-to-square",
-//       },
-
-//       {
-//         title: "Task Categories",
-//         description:
-//           "Organize tasks into different categories for better management.",
-//         icon: "fa-solid fa-folder-tree",
-//       },
-
-//       {
-//         title: "Priority Levels",
-//         description:
-//           "Assign priorities to focus on the most important tasks first.",
-//         icon: "fa-solid fa-flag",
-//       },
-
-//       {
-//         title: "Local Storage",
-//         description:
-//           "Automatically saves tasks in the browser without a database.",
-//         icon: "fa-solid fa-database",
-//       },
-
-//       {
-//         title: "Search Tasks",
-//         description: "Quickly find tasks using instant search functionality.",
-//         icon: "fa-solid fa-magnifying-glass",
-//       },
-
-//       {
-//         title: "Responsive UI",
-//         description:
-//           "Works smoothly across desktop, tablet and mobile devices.",
-//         icon: "fa-solid fa-mobile-screen-button",
-//       },
-//     ],
-
-//     github: "#",
-
-//     liveDemo: "#",
-
-//     badges: ["Coming Soon"],
-
-//     showOnHome: true,
-
-//     projectInformation: [
-//       {
-//         label: "Year",
-//         value: "2025",
-//         icon: "fa-regular fa-calendar",
-//       },
-
-//       {
-//         label: "Duration",
-//         value: "3 Weeks",
-//         icon: "fa-regular fa-clock",
-//       },
-
-//       {
-//         label: "Status",
-//         value: "In Progress",
-//         icon: "fa-solid fa-circle-check",
-//       },
-
-//       {
-//         label: "Role",
-//         value: "Frontend Developer",
-//         icon: "fa-solid fa-user",
-//       },
-
-//       {
-//         label: "Client",
-//         value: "Personal Project",
-//         icon: "fa-solid fa-building",
-//       },
-
-//       {
-//         label: "Platform",
-//         value: "Web",
-//         icon: "fa-solid fa-desktop",
-//       },
-
-//       {
-//         label: "Version",
-//         value: "1.0",
-//         icon: "fa-solid fa-code-branch",
-//       },
-
-//       {
-//         label: "Last Updated",
-//         value: "July 2026",
-//         icon: "fa-solid fa-rotate",
-//       },
-//     ],
-//   },
-
-//   // more objects here!
-// ];
-
 const projects = [
 
   {
@@ -961,133 +301,133 @@ const projects = [
     ],
   },
 
-  {
-    id: 4,
-    slug: "ngo-management-system",
-    title: "NGO Management System",
-    category: "PHP & Laravel Full Stack",
-    shortDescription:
-      "End-to-end organizational platform for managing volunteers, donor records, welfare campaigns, and financial transparency.",
-    overviewHeading: "Digitalizing Welfare & Donor Operations",
-    detailedDescription:
-      "A comprehensive web-based ERP tailored for non-governmental organizations. Built with PHP, Laravel, and MySQL to centralize volunteer registration, track incoming donations, manage relief campaigns, and generate audit-ready financial reports.",
-    thumbnail: "images/projects/ngo/thumbnail.avif",
-    screenshots: [
-      "images/projects/ngo/p2i-img1.png",
-      "images/projects/ngo/p2i-img2.png",
-      "images/projects/ngo/p2i-img3.png",
-    ],
-    technologies: [
-      {
-        name: "PHP & Laravel",
-        role: "Backend MVC",
-        icon: "fa-brands fa-laravel",
-        className: "laravel-tech",
-      },
-      {
-        name: "MySQL",
-        role: "Relational DB",
-        icon: "fa-solid fa-database",
-        className: "mysql-tech",
-      },
-      {
-        name: "Bootstrap 5",
-        role: "Responsive UI",
-        icon: "fa-brands fa-bootstrap",
-        className: "bootstrap-tech",
-      },
-      {
-        name: "JavaScript / jQuery",
-        role: "Dynamic DOM",
-        icon: "fa-brands fa-js",
-        className: "javascript-tech",
-      },
-    ],
-    features: [
-      {
-        title: "Donation & Fund Tracking",
-        description:
-          "Logs donor contributions, generates automated receipts, and maps funds to specific welfare drives.",
-        icon: "fa-solid fa-hand-holding-heart",
-      },
-      {
-        title: "Volunteer Directory",
-        description:
-          "Manages member onboarding, skill tagging, regional assignments, and attendance logs.",
-        icon: "fa-solid fa-users-gear",
-      },
-      {
-        title: "Role-Based Access Control",
-        description:
-          "Separates permissions across Super Admins, Accountants, and Field Coordinators.",
-        icon: "fa-solid fa-user-lock",
-      },
-      {
-        title: "Campaign Management",
-        description:
-          "Tracks fundraising targets, beneficiary distributions, and live campaign progress.",
-        icon: "fa-solid fa-bullhorn",
-      },
-      {
-        title: "Audit & PDF Reports",
-        description:
-          "Exports monthly financial summaries and member activity reports for stakeholder transparency.",
-        icon: "fa-solid fa-file-invoice-dollar",
-      },
-      {
-        title: "Analytics Dashboard",
-        description:
-          "Provides real-time KPIs on total funds raised, active drives, and beneficiary outreach.",
-        icon: "fa-solid fa-chart-pie",
-      },
-    ],
-    github: "https://github.com/rao-awais-18/ngo-management-system",
-    liveDemo: "#",
-    badges: ["Full Stack"],
-    showOnHome: true,
-    projectInformation: [
-      {
-        label: "Year",
-        value: "2026",
-        icon: "fa-regular fa-calendar",
-      },
-      {
-        label: "Duration",
-        value: "5 Weeks",
-        icon: "fa-regular fa-clock",
-      },
-      {
-        label: "Status",
-        value: "Completed",
-        icon: "fa-solid fa-circle-check",
-      },
-      {
-        label: "Role",
-        value: "Full Stack Developer",
-        icon: "fa-solid fa-user",
-      },
-      {
-        label: "Client",
-        value: "Academic / Welfare",
-        icon: "fa-solid fa-building",
-      },
-      {
-        label: "Platform",
-        value: "Web",
-        icon: "fa-solid fa-desktop",
-      },
-      {
-        label: "Version",
-        value: "1.0",
-        icon: "fa-solid fa-code-branch",
-      },
-      {
-        label: "Last Updated",
-        value: "July 2026",
-        icon: "fa-solid fa-rotate",
-      },
-    ],
-  },
+  // {
+  //   id: 4,
+  //   slug: "ngo-management-system",
+  //   title: "NGO Management System",
+  //   category: "PHP & Laravel Full Stack",
+  //   shortDescription:
+  //     "End-to-end organizational platform for managing volunteers, donor records, welfare campaigns, and financial transparency.",
+  //   overviewHeading: "Digitalizing Welfare & Donor Operations",
+  //   detailedDescription:
+  //     "A comprehensive web-based ERP tailored for non-governmental organizations. Built with PHP, Laravel, and MySQL to centralize volunteer registration, track incoming donations, manage relief campaigns, and generate audit-ready financial reports.",
+  //   thumbnail: "images/projects/ngo/thumbnail.avif",
+  //   screenshots: [
+  //     "images/projects/ngo/p2i-img1.png",
+  //     "images/projects/ngo/p2i-img2.png",
+  //     "images/projects/ngo/p2i-img3.png",
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "PHP & Laravel",
+  //       role: "Backend MVC",
+  //       icon: "fa-brands fa-laravel",
+  //       className: "laravel-tech",
+  //     },
+  //     {
+  //       name: "MySQL",
+  //       role: "Relational DB",
+  //       icon: "fa-solid fa-database",
+  //       className: "mysql-tech",
+  //     },
+  //     {
+  //       name: "Bootstrap 5",
+  //       role: "Responsive UI",
+  //       icon: "fa-brands fa-bootstrap",
+  //       className: "bootstrap-tech",
+  //     },
+  //     {
+  //       name: "JavaScript / jQuery",
+  //       role: "Dynamic DOM",
+  //       icon: "fa-brands fa-js",
+  //       className: "javascript-tech",
+  //     },
+  //   ],
+  //   features: [
+  //     {
+  //       title: "Donation & Fund Tracking",
+  //       description:
+  //         "Logs donor contributions, generates automated receipts, and maps funds to specific welfare drives.",
+  //       icon: "fa-solid fa-hand-holding-heart",
+  //     },
+  //     {
+  //       title: "Volunteer Directory",
+  //       description:
+  //         "Manages member onboarding, skill tagging, regional assignments, and attendance logs.",
+  //       icon: "fa-solid fa-users-gear",
+  //     },
+  //     {
+  //       title: "Role-Based Access Control",
+  //       description:
+  //         "Separates permissions across Super Admins, Accountants, and Field Coordinators.",
+  //       icon: "fa-solid fa-user-lock",
+  //     },
+  //     {
+  //       title: "Campaign Management",
+  //       description:
+  //         "Tracks fundraising targets, beneficiary distributions, and live campaign progress.",
+  //       icon: "fa-solid fa-bullhorn",
+  //     },
+  //     {
+  //       title: "Audit & PDF Reports",
+  //       description:
+  //         "Exports monthly financial summaries and member activity reports for stakeholder transparency.",
+  //       icon: "fa-solid fa-file-invoice-dollar",
+  //     },
+  //     {
+  //       title: "Analytics Dashboard",
+  //       description:
+  //         "Provides real-time KPIs on total funds raised, active drives, and beneficiary outreach.",
+  //       icon: "fa-solid fa-chart-pie",
+  //     },
+  //   ],
+  //   github: "https://github.com/rao-awais-18/ngo-management-system",
+  //   liveDemo: "#",
+  //   badges: ["Full Stack"],
+  //   showOnHome: true,
+  //   projectInformation: [
+  //     {
+  //       label: "Year",
+  //       value: "2026",
+  //       icon: "fa-regular fa-calendar",
+  //     },
+  //     {
+  //       label: "Duration",
+  //       value: "5 Weeks",
+  //       icon: "fa-regular fa-clock",
+  //     },
+  //     {
+  //       label: "Status",
+  //       value: "Completed",
+  //       icon: "fa-solid fa-circle-check",
+  //     },
+  //     {
+  //       label: "Role",
+  //       value: "Full Stack Developer",
+  //       icon: "fa-solid fa-user",
+  //     },
+  //     {
+  //       label: "Client",
+  //       value: "Academic / Welfare",
+  //       icon: "fa-solid fa-building",
+  //     },
+  //     {
+  //       label: "Platform",
+  //       value: "Web",
+  //       icon: "fa-solid fa-desktop",
+  //     },
+  //     {
+  //       label: "Version",
+  //       value: "1.0",
+  //       icon: "fa-solid fa-code-branch",
+  //     },
+  //     {
+  //       label: "Last Updated",
+  //       value: "July 2026",
+  //       icon: "fa-solid fa-rotate",
+  //     },
+  //   ],
+  // },
 
   {
     id: 5,
@@ -1232,133 +572,133 @@ const projects = [
     ],
   },
 
-  {
-    id: 6,
-    slug: "task-manager-app",
-    title: "Task Manager App",
-    category: "JavaScript Application",
-    shortDescription:
-      "Lightweight browser-based productivity manager with priority tagging, instant search, and persistent local storage.",
-    overviewHeading: "Streamlined Daily Task Execution",
-    detailedDescription:
-      "A clean JavaScript productivity application designed for rapid daily planning. Supports full CRUD workflows, priority filtering, category grouping, and automatic state persistence via the browser's Local Storage API.",
-    thumbnail: "images/projects/project3/thumbnail.avif",
-    screenshots: [
-      "images/projects/project3/p3-img1.png",
-      "images/projects/project3/p3-img2.png",
-      "images/projects/project3/p3-img3.png",
-    ],
-    technologies: [
-      {
-        name: "HTML5",
-        role: "Structure",
-        icon: "fa-brands fa-html5",
-        className: "html5-tech",
-      },
-      {
-        name: "CSS3",
-        role: "Styling",
-        icon: "fa-brands fa-css3-alt",
-        className: "css3-tech",
-      },
-      {
-        name: "JavaScript",
-        role: "State & Logic",
-        icon: "fa-brands fa-js",
-        className: "javascript-tech",
-      },
-      {
-        name: "Local Storage",
-        role: "Client Persistence",
-        icon: "fa-solid fa-database",
-        className: "localstorage-tech",
-      },
-    ],
-    features: [
-      {
-        title: "CRUD Operations",
-        description:
-          "Create, edit, complete, and delete tasks with immediate DOM updates.",
-        icon: "fa-solid fa-pen-to-square",
-      },
-      {
-        title: "Task Categories",
-        description:
-          "Group work, study, and personal items into separate filterable lists.",
-        icon: "fa-solid fa-folder-tree",
-      },
-      {
-        title: "Priority Levels",
-        description:
-          "Tag high, medium, and low urgency tasks to focus on critical deadlines first.",
-        icon: "fa-solid fa-flag",
-      },
-      {
-        title: "Local Storage Sync",
-        description:
-          "Automatically serializes and restores tasks across browser sessions without a backend.",
-        icon: "fa-solid fa-database",
-      },
-      {
-        title: "Instant Live Search",
-        description:
-          "Filters tasks in real time by keyword as you type.",
-        icon: "fa-solid fa-magnifying-glass",
-      },
-      {
-        title: "Responsive UI",
-        description:
-          "Adapts cleanly across desktop, tablet, and smartphone screens.",
-        icon: "fa-solid fa-mobile-screen-button",
-      },
-    ],
-    github: "https://github.com/rao-awais-18/task-manager-app",
-    liveDemo: "#",
-    badges: ["Utility"],
-    showOnHome: false,
-    projectInformation: [
-      {
-        label: "Year",
-        value: "2025",
-        icon: "fa-regular fa-calendar",
-      },
-      {
-        label: "Duration",
-        value: "2 Weeks",
-        icon: "fa-regular fa-clock",
-      },
-      {
-        label: "Status",
-        value: "Completed",
-        icon: "fa-solid fa-circle-check",
-      },
-      {
-        label: "Role",
-        value: "Frontend Developer",
-        icon: "fa-solid fa-user",
-      },
-      {
-        label: "Client",
-        value: "Personal Project",
-        icon: "fa-solid fa-building",
-      },
-      {
-        label: "Platform",
-        value: "Web",
-        icon: "fa-solid fa-desktop",
-      },
-      {
-        label: "Version",
-        value: "1.0",
-        icon: "fa-solid fa-code-branch",
-      },
-      {
-        label: "Last Updated",
-        value: "December 2025",
-        icon: "fa-solid fa-rotate",
-      },
-    ],
-  },
+  // {
+  //   id: 6,
+  //   slug: "task-manager-app",
+  //   title: "Task Manager App",
+  //   category: "JavaScript Application",
+  //   shortDescription:
+  //     "Lightweight browser-based productivity manager with priority tagging, instant search, and persistent local storage.",
+  //   overviewHeading: "Streamlined Daily Task Execution",
+  //   detailedDescription:
+  //     "A clean JavaScript productivity application designed for rapid daily planning. Supports full CRUD workflows, priority filtering, category grouping, and automatic state persistence via the browser's Local Storage API.",
+  //   thumbnail: "images/projects/project3/thumbnail.avif",
+  //   screenshots: [
+  //     "images/projects/project3/p3-img1.png",
+  //     "images/projects/project3/p3-img2.png",
+  //     "images/projects/project3/p3-img3.png",
+  //   ],
+  //   technologies: [
+  //     {
+  //       name: "HTML5",
+  //       role: "Structure",
+  //       icon: "fa-brands fa-html5",
+  //       className: "html5-tech",
+  //     },
+  //     {
+  //       name: "CSS3",
+  //       role: "Styling",
+  //       icon: "fa-brands fa-css3-alt",
+  //       className: "css3-tech",
+  //     },
+  //     {
+  //       name: "JavaScript",
+  //       role: "State & Logic",
+  //       icon: "fa-brands fa-js",
+  //       className: "javascript-tech",
+  //     },
+  //     {
+  //       name: "Local Storage",
+  //       role: "Client Persistence",
+  //       icon: "fa-solid fa-database",
+  //       className: "localstorage-tech",
+  //     },
+  //   ],
+  //   features: [
+  //     {
+  //       title: "CRUD Operations",
+  //       description:
+  //         "Create, edit, complete, and delete tasks with immediate DOM updates.",
+  //       icon: "fa-solid fa-pen-to-square",
+  //     },
+  //     {
+  //       title: "Task Categories",
+  //       description:
+  //         "Group work, study, and personal items into separate filterable lists.",
+  //       icon: "fa-solid fa-folder-tree",
+  //     },
+  //     {
+  //       title: "Priority Levels",
+  //       description:
+  //         "Tag high, medium, and low urgency tasks to focus on critical deadlines first.",
+  //       icon: "fa-solid fa-flag",
+  //     },
+  //     {
+  //       title: "Local Storage Sync",
+  //       description:
+  //         "Automatically serializes and restores tasks across browser sessions without a backend.",
+  //       icon: "fa-solid fa-database",
+  //     },
+  //     {
+  //       title: "Instant Live Search",
+  //       description:
+  //         "Filters tasks in real time by keyword as you type.",
+  //       icon: "fa-solid fa-magnifying-glass",
+  //     },
+  //     {
+  //       title: "Responsive UI",
+  //       description:
+  //         "Adapts cleanly across desktop, tablet, and smartphone screens.",
+  //       icon: "fa-solid fa-mobile-screen-button",
+  //     },
+  //   ],
+  //   github: "https://github.com/rao-awais-18/task-manager-app",
+  //   liveDemo: "#",
+  //   badges: ["Utility"],
+  //   showOnHome: false,
+  //   projectInformation: [
+  //     {
+  //       label: "Year",
+  //       value: "2025",
+  //       icon: "fa-regular fa-calendar",
+  //     },
+  //     {
+  //       label: "Duration",
+  //       value: "2 Weeks",
+  //       icon: "fa-regular fa-clock",
+  //     },
+  //     {
+  //       label: "Status",
+  //       value: "Completed",
+  //       icon: "fa-solid fa-circle-check",
+  //     },
+  //     {
+  //       label: "Role",
+  //       value: "Frontend Developer",
+  //       icon: "fa-solid fa-user",
+  //     },
+  //     {
+  //       label: "Client",
+  //       value: "Personal Project",
+  //       icon: "fa-solid fa-building",
+  //     },
+  //     {
+  //       label: "Platform",
+  //       value: "Web",
+  //       icon: "fa-solid fa-desktop",
+  //     },
+  //     {
+  //       label: "Version",
+  //       value: "1.0",
+  //       icon: "fa-solid fa-code-branch",
+  //     },
+  //     {
+  //       label: "Last Updated",
+  //       value: "December 2025",
+  //       icon: "fa-solid fa-rotate",
+  //     },
+  //   ],
+  // },
 ];
 
 // FOR SEO
