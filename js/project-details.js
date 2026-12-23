@@ -240,6 +240,79 @@ function renderGallery() {
 
 renderGallery();
 
+function renderProjectVideos() {
+  const section = document.getElementById("project-video-section");
+  const container = document.getElementById("project-video");
+
+  if (!section || !container || !currentProject) {
+    return;
+  }
+
+  const rawVideos = Array.isArray(currentProject.videos)
+    ? currentProject.videos
+    : [];
+
+  if (rawVideos.length === 0) {
+    section.hidden = true;
+    container.innerHTML = "";
+    return;
+  }
+
+  const itemsHTML = rawVideos
+    .map((video, index) => {
+      const item = typeof video === "string" ? { src: video } : video || {};
+      if (!item.src) return "";
+
+      const typeAttr = item.type ? ` type="${item.type}"` : "";
+      const posterAttr = item.poster
+        ? ` poster="${item.poster}"`
+        : currentProject.thumbnail
+          ? ` poster="${currentProject.thumbnail}"`
+          : "";
+      const label = item.title || `${currentProject.title} Demo ${index + 1}`;
+
+      return `
+        <div class="project-video-card">
+          <div class="project-video-frame">
+            <video controls preload="metadata" playsinline${posterAttr}>
+              <source src="${item.src}"${typeAttr} />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <p class="project-video-caption">${label}</p>
+        </div>
+      `;
+    })
+    .filter(Boolean)
+    .join("");
+
+  if (!itemsHTML) {
+    section.hidden = true;
+    return;
+  }
+
+  container.innerHTML = `
+    <div class="project-details-page-section-header">
+      <span class="project-details-page-section-label">
+        LIVE WALKTHROUGH
+      </span>
+      <h2 class="gradient-text">
+        Product Demo
+      </h2>
+      <p>
+        Watch the core workflows, live states, and interactions in action.
+      </p>
+    </div>
+    <div class="project-video-grid">
+      ${itemsHTML}
+    </div>
+  `;
+
+  section.hidden = false;
+}
+
+renderProjectVideos();
+
 function initializeGallery() {
   const galleryItems = document.querySelectorAll(".gallery-item");
 

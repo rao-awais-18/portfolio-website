@@ -21,6 +21,162 @@
 // ======================================================
 
 const projects = [
+  {
+    id: 1,
+    slug: "spendpulse",
+    title: "SpendPulse — FinOps & API Anomaly Detector",
+    category: "Full-Stack & Database Engineering",
+    shortDescription:
+      "Real-time FinOps SaaS platform for tracking cloud API spend, quota limits, and cost anomalies using MongoDB Time-Series and window functions.",
+    overviewHeading: "Real-Time API Cost Intelligence & Anomaly Control",
+    detailedDescription:
+      "SpendPulse is a production-style FinOps and observability platform engineered to monitor third-party API usage (OpenAI, AWS, Stripe, Twilio, Brevo) in real time. Built with the native MongoDB driver, it leverages Time-Series collections, 30-day TTL auto-retention, $setWindowFields rolling baselines, strict $jsonSchema validation, ESR compound indexes, and live explain('executionStats') diagnostics—wrapped in a dark-mode React dashboard with JWT authentication, personal API keys, Discord/Slack webhooks, multi-currency conversion, and CSV reporting.",
+    thumbnail: "images/projects/spendpulse/spendpulse-thumbnail.webp",
+    videos: [
+      {
+        title: "Interactive Feature Walkthrough",
+        src: "videos/projects/spendpulse/spendpulse-demo.webm",
+        type: "video/webm",
+        poster: "images/projects/spendpulse/spendpulse-thumbnail.webp",
+      },
+    ],
+    screenshots: [
+      "images/projects/spendpulse/spendpulse-overview.webp",
+      "images/projects/spendpulse/spendpulse-rules.webp",
+      "images/projects/spendpulse/spendpulse-transaction-management.webp",
+      "images/projects/spendpulse/spendpulse-views.webp",
+      "images/projects/spendpulse/spendpulse-api-logs.webp",
+      "images/projects/spendpulse/spendpulse-anomalies.webp",
+    ],
+    technologies: [
+      {
+        name: "React (Vite)",
+        role: "Dark-Mode Dashboard",
+        icon: "fa-brands fa-react",
+        className: "react-tech",
+      },
+      {
+        name: "Node.js & Express",
+        role: "REST API & Webhooks",
+        icon: "fa-brands fa-node-js",
+        className: "node-tech",
+      },
+      {
+        name: "MongoDB Atlas",
+        role: "Time-Series & Aggregations",
+        icon: "fa-solid fa-database",
+        className: "mongodb-tech",
+      },
+      {
+        name: "Tailwind CSS",
+        role: "UI Styling & Layout",
+        icon: "fa-brands fa-css3-alt",
+        className: "css3-tech",
+      },
+      {
+        name: "JWT & Bcrypt",
+        role: "Auth & API Keys",
+        icon: "fa-solid fa-shield-halved",
+        className: "javascript-tech",
+      },
+    ],
+    features: [
+      {
+        title: "MongoDB Time-Series & Rolling Baselines",
+        description:
+          "Stores telemetry in a Time-Series api_logs collection with 30-day TTL auto-expiration and computes hourly spend baselines via $setWindowFields.",
+        icon: "fa-solid fa-chart-line",
+      },
+      {
+        title: "Dynamic Alert, Quota & 429 Rules",
+        description:
+          "Full CRUD rules engine with $jsonSchema validation supporting custom providers, spend thresholds, multipliers, daily call quotas, and HTTP 429 spike detection.",
+        icon: "fa-solid fa-sliders",
+      },
+      {
+        title: "JWT Auth, API Keys & Snippets",
+        description:
+          "Multi-user registration/login issuing unique sp_... API keys with a copy-ready Node.js fetch integration snippet for seamless external app logging.",
+        icon: "fa-solid fa-key",
+      },
+      {
+        title: "Discord & Slack Webhook Alerts",
+        description:
+          "Automatically dispatches real-time JSON notifications to configured Discord or Slack webhooks whenever a CRITICAL anomaly or rate-limit hit occurs.",
+        icon: "fa-solid fa-bell",
+      },
+      {
+        title: "Live Explain Diagnostics & Filtering",
+        description:
+          "Inspects nested Time-Series .explain('executionStats') directly in the UI alongside provider/tenant filtering, 10s live auto-refresh, and one-click CSV export.",
+        icon: "fa-solid fa-magnifying-glass-chart",
+      },
+      {
+        title: "Multi-Currency & Audio Feedback",
+        description:
+          "Converts KPIs, Recharts graphs, and custom log ingestion across USD, EUR, PKR, INR, and GBP with toggleable Web Audio alert sounds.",
+        icon: "fa-solid fa-coins",
+      },
+    ],
+    github: "https://github.com/rao-awais-18/spendpulse",
+    liveDemo: "https://spendpulse-awais.vercel.app/",
+    resources: [
+      {
+        title: "Backend API Health",
+        url: "https://spendpulse-backend.onrender.com/api/health",
+        icon: "fa-solid fa-server",
+      },
+      {
+        title: "GitHub Repository",
+        url: "https://github.com/rao-awais-18/spendpulse",
+        icon: "fa-brands fa-github",
+      },
+    ],
+    badges: ["Live", "Full-Stack"],
+    showOnHome: true,
+    projectInformation: [
+      {
+        label: "Year",
+        value: "2026",
+        icon: "fa-regular fa-calendar",
+      },
+      {
+        label: "Duration",
+        value: "2 Weeks",
+        icon: "fa-regular fa-clock",
+      },
+      {
+        label: "Status",
+        value: "Live & Deployed",
+        icon: "fa-solid fa-circle-check",
+      },
+      {
+        label: "Role",
+        value: "Full-Stack Developer",
+        icon: "fa-solid fa-user",
+      },
+      {
+        label: "Client",
+        value: "Advance DB Project",
+        icon: "fa-solid fa-building",
+      },
+      {
+        label: "Platform",
+        value: "Web (Vercel + Render)",
+        icon: "fa-solid fa-desktop",
+      },
+      {
+        label: "Version",
+        value: "2.0",
+        icon: "fa-solid fa-code-branch",
+      },
+      {
+        label: "Last Updated",
+        value: "December 2026",
+        icon: "fa-solid fa-rotate",
+      },
+    ],
+  },
 
   {
     id: 2,
@@ -33,6 +189,7 @@ const projects = [
     detailedDescription:
       "A production-ready MERN stack e-commerce solution tailored for physical building materials and pesticides retail. Engineered with a reusable multi-tenant architecture, Upstash Redis caching for sub-100ms catalog reads, server-side pagination, and an administrative CRUD dashboard.",
     thumbnail: "images/projects/hafiz-buildcrop/hafiz-buildcrop-thumbnail.webp",
+    videos: [],
     screenshots: [
       "images/projects/hafiz-buildcrop/hfz-bldcrp-img1.webp",
       "images/projects/hafiz-buildcrop/hfz-bldcrp-img2.webp",
@@ -174,6 +331,7 @@ const projects = [
     detailedDescription:
       "A cross-platform mobile application built with Flutter and Dart to help students organize coursework, track exam schedules, and break down complex topics using integrated AI study assistance.",
     thumbnail: "images/projects/smart-study-companion/smart-study-thumbnail.webp",
+    videos: [],
     screenshots: [
       "images/projects/smart-study-companion/gallery-img1.webp",
       "images/projects/smart-study-companion/gallery-img2.webp",
@@ -312,6 +470,7 @@ const projects = [
   //   detailedDescription:
   //     "A comprehensive web-based ERP tailored for non-governmental organizations. Built with PHP, Laravel, and MySQL to centralize volunteer registration, track incoming donations, manage relief campaigns, and generate audit-ready financial reports.",
   //   thumbnail: "images/projects/ngo/thumbnail.avif",
+  //   videos: [],
   //   screenshots: [
   //     "images/projects/ngo/p2i-img1.png",
   //     "images/projects/ngo/p2i-img2.png",
@@ -440,6 +599,7 @@ const projects = [
     detailedDescription:
       "A high-performance personal portfolio built with vanilla HTML5, CSS3, and modular JavaScript. Instead of static hardcoded pages, projects, skills, and case studies render dynamically from structured data objects with responsive layouts tailored from 385px mobile screens to wide desktops.",
     thumbnail: "images/projects/portfolio-website/portfolio-website-thumbnail.webp",
+    videos: [],
     screenshots: [
       "images/projects/portfolio-website/portfolio-img1.webp",
       "images/projects/portfolio-website/portfolio-img2.webp",
@@ -583,6 +743,7 @@ const projects = [
   //   detailedDescription:
   //     "A clean JavaScript productivity application designed for rapid daily planning. Supports full CRUD workflows, priority filtering, category grouping, and automatic state persistence via the browser's Local Storage API.",
   //   thumbnail: "images/projects/project3/thumbnail.avif",
+  //   videos: [],
   //   screenshots: [
   //     "images/projects/project3/p3-img1.png",
   //     "images/projects/project3/p3-img2.png",

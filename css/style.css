@@ -2993,6 +2993,41 @@ footer {
 }
 
 /* ==========================
+   Project Videos
+========================== */
+.project-video {
+  padding-bottom: 2.5rem;
+}
+
+.project-video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.project-video-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.project-video-frame video {
+  width: 100%;
+  max-height: 540px;
+  display: block;
+  background: #070b14;
+  object-fit: contain;
+}
+
+.project-video-caption {
+  padding: 0.85rem 1.1rem;
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ==========================
    Project Gallery
 ========================== */
 .gallery-grid {
